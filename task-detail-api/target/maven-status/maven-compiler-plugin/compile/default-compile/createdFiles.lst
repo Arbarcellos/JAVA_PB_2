@@ -1,0 +1,5 @@
+br\edu\infnet\task_detail_api\model\service\FeriadoService.class
+br\edu\infnet\task_detail_api\model\clients\BrasilAPIFeriadosFeignClient.class
+br\edu\infnet\task_detail_api\model\controller\FeriadoController.class
+br\edu\infnet\task_detail_api\TaskDetailApiApplication.class
+br\edu\infnet\task_detail_api\model\domain\Feriado.class
